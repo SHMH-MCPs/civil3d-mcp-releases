@@ -26,7 +26,7 @@ Start-Process $setup -ArgumentList "--login --gui"
 - The download is the official setup from GitHub (https://github.com/SHMH-MCPs/civil3d-mcp-releases/releases/latest/download/Civil3D-MCP-Setup.exe); it verifies what it downloads against the release's SHA256SUMS.txt.
 - Run the lines as they are: setup leaves helper programs running, so `Start-Process -Wait` would never return.
 - Exit code 0: installed (the output lists each step; "One more step" means the sign-in). Anything else: show the person the output and stop.
-- Setup connects the AI assistants it finds on this PC (Claude Code, Claude Desktop, Cursor, VS Code, Windsurf, Gemini CLI, Codex) to Civil 3D MCP.
+- Setup connects the AI assistants it finds on this PC (Claude Code, Claude Desktop, Cline, Cursor, VS Code, Windsurf, Gemini CLI, Codex) to Civil 3D MCP.
 - At Civil 3D's next start it may ask whether to load Civil3DMcp.dll: the person clicks Load.
 
 ## 2. Sign in
